@@ -1,0 +1,23 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.upload-box {
+  margin: 20px 0;
+}
+
+button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
